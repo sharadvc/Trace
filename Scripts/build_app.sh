@@ -31,7 +31,7 @@ fi
 echo "==> Generating custom macOS app icon..."
 rm -rf "$ICONSET_DIR"
 mkdir -p "$ROOT_DIR/build"
-swift "$ROOT_DIR/Scripts/generate_icon.swift" "$ICONSET_DIR"
+swift "$ROOT_DIR/Scripts/generate_icon.swift" "$ICONSET_DIR" "$ROOT_DIR/Resources/AppIcon-Master.png"
 iconutil -c icns "$ICONSET_DIR" -o "$ROOT_DIR/build/AppIcon.icns"
 
 echo "==> Assembling ${APP_NAME}.app bundle..."

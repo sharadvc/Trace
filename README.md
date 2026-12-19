@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="Resources/Trace-Icon.png" alt="Trace macOS app icon" width="96" height="96" />
+</p>
+
 # Trace
 
 Native macOS utility for finding downloaded files by where they came from and what happened to them afterward.
