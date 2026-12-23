@@ -31,7 +31,7 @@ macOS already records download URLs, referring pages, quarantine timestamps, and
 
 ### Download DMG
 
-Grab `Trace-1.0.0.dmg` from the [GitHub Releases](https://github.com/sharadvc/Trace/releases) page, open it, and drag `Trace.app` into `Applications`.
+Grab `Trace-1.0.0.dmg` from the [GitHub Releases](https://github.com/commitsv/Trace/releases) page, open it, and drag `Trace.app` into `Applications`.
 
 Because the release bundle is ad-hoc signed rather than Apple Developer notarized, macOS Gatekeeper may ask you to allow it on first launch: right-click `Trace.app` in Applications and choose Open, or run:
 
@@ -44,7 +44,7 @@ xattr -dr com.apple.quarantine /Applications/Trace.app
 Requires macOS 14.0+ and Swift 6 (Xcode Command Line Tools are sufficient; full Xcode.app is not required).
 
 ```bash
-git clone https://github.com/sharadvc/Trace.git
+git clone https://github.com/commitsv/Trace.git
 cd Trace
 
 # Run all 15 test and benchmark suites
